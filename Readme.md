@@ -1,2 +1,3 @@
-### Testing file is cool
+### Testing Git and Github
 great file for all
+
